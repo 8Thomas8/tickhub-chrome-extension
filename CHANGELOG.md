@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/8Thomas8/tickhub-chrome-extension/compare/1.0.1...1.0.2) (2026-12-03)
+
+
+### Bug Fixes
+
+* replace extension icon ([#65](https://github.com/8Thomas8/tickhub-chrome-extension/issues/65)) ([471e1e0](https://github.com/8Thomas8/tickhub-chrome-extension/commit/471e1e0f051282ca9d6c66ebb3f7b8bd2b3af3c2))
+
 ## [1.0.1](https://github.com/8Thomas8/tickhub-chrome-extension/compare/1.0.0...1.0.1) (2026-06-12)
 
 
