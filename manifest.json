@@ -17,7 +17,8 @@
     "default_title": "Tickhub - Click to mark all files as viewed or not viewed."
   },
   "icons": {
-    "48": "assets/images/icon.png"
+    "48": "assets/images/icon.png",
+    "128": "assets/images/icon-128.png"
   },
   "content_scripts": [
     {
